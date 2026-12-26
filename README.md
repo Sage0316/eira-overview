@@ -19,6 +19,10 @@ People know this without thinking. Most conversational AI does not, and offers e
 
 Speaking first belongs to the second question. Sometimes the user comes over and says, "Something good happened today." Whoever speaks first, the next words have to fit.
 
+## Why I built it
+
+I come to AI with a master's degree in psychology and a background in psychological research. In conversation, a face, a pause, or a tone of voice can change what the right words are. I wanted to know whether an AI could take that into account without agreeing with everything, giving advice nobody asked for, or taking the choice away from the user.
+
 ## What it tries to say
 
 | | |
@@ -41,6 +45,15 @@ Speaking first belongs to the second question. Sometimes the user comes over and
 - **3,795 automated tests**, all passing (v103, December 2026)
 
 **One example.** EIRA kept reading a normal face as tired, so it would have asked the wrong question. Measuring real footage showed the cause, and the criteria were reset. These limits have been measured on one person so far, so testing with more faces is the next step.
+
+## Limits and next steps
+
+The automated tests verify specific aspects of EIRA's intended behavior. They do not establish whether those behaviors benefit users. That requires empirical research with users.
+
+- Do its readings of expression hold up across different people?
+- When do people welcome an AI that speaks first, and when is it too much?
+- How do memory and personalization change a relationship over time?
+- How can we measure too much agreement, or emotional support that misses the mark?
 
 ## Privacy
 
